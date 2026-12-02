@@ -1,0 +1,6 @@
+{
+  "name": "DevOps Command & Devops_resume Hub",
+  "description": "Interactive AWS DevOps portfolio, daily learning tracker, skills matrix, interview prep workspace, AI copilot, Devops_resume ATS generator, and AWS EKS GitOps blueprint.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
